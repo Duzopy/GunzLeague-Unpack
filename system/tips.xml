@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML>
+
+<!-- Category
+	default = 0 
+	0 - 일반
+	1 - 개인전
+	2 - 팀전
+	3 - 클랜전
+	4 - 왕초보
+	5 - 초보
+	6 - 중수
+	7 - 고수
+
+	MSG태그의 id는 특정한 조건에만 발동될 경우를 위해서 만들어놓음.
+-->
+
+<!-- 일반 -->
+<TIPS category="0">
+	<!-- STATIC TIPS -->
+	<MSG>Se você tem alguma dúvida sobre o Gunz League, pode pedir ajuda no fórum.</MSG>
+	<MSG>Você só pode assistir aos replays do Gunz League a partir do cliente.</MSG>
+	<MSG>Aperte a tecla F11 para começar a gravar um replay. Aperte F11 novamente para parar a gravação.</MSG>
+	<MSG>Você pode assistir a um replay clicando no botão "Replay", no lobby.</MSG>
+	<MSG>Screenshots são salvas em /Meus Documentos/Gunz/Screenshots.</MSG>
+	<MSG>Entre um clã o quanto antes para experimentar jogar uma Clan War!</MSG>
+	<MSG>Aperte a tecla F12 para tirar uma screenshot.</MSG>
+	<MSG>Divulgue o Gunz League para seus amigos! Quanto mais clãs e jogadores, mais divertido o jogo fica!</MSG>
+	<MSG>Todos os itens premium podem ser compartilhados entre personagens da conta através do banco.</MSG>
+	<MSG>Você usa um roteador? Tente redirecionar suas portas para melhorar seu tempo de resposta.</MSG>
+	<MSG>Você pode dar um item de presente ao seu amigo usando a função "Presentear" no site do Gunz League.</MSG>
+	<MSG>O Gunz League está lento no seu computador? Use o botão de otimização nas opções.</MSG>
+	<MSG>Você pode clicar no botão "Jogar!" para entrar automaticamente em uma sala aleatória.</MSG>
+	<MSG>Nunca divulgue sua senha para ninguém. Ninguém da Staff pedirá pela sua senha.</MSG>
+	<MSG>Os itens cash comprados na loja de itens aparecerão no seu banco.</MSG>
+	<MSG>Itens de bounty não podem ser compartilhados entre personagens pelo banco.</MSG>
+	<MSG>Uso o modo de treinamento para praticar suas habilidades sem perder experiência.</MSG>
+	<MSG>Use o comando '/r' para responder rapidamente uma mensagem privada.</MSG>
+	<MSG>Se você tiver um personagem no Lv. 21, não poderá mais entrar no canal de Entrada ou Iniciantes com nenhum personagem da conta.</MSG>
+
+
+	<!-- GM Message -->
+	<MSG>Qualquer nome de personagem considerado ofensivo por outros pode ser restringido.</MSG>
+	<MSG>Qualquer pessoa que ofender outra no jogo estará sujeita a uma punição cabível pela Staff.</MSG>
+
+	<!-- 새로 추가 -->
+	<MSG>Se você se defender com sucesso de um ataque por arma branca, pode lançar um massive no outro jogador!</MSG>
+	<MSG>Aperte Ctrl+[Número] no modo de observação para designar um número a um jogador.</MSG>
+
+	<!-- 클랜전 전용 -->
+	<MSG>Você já jogou uma Clan War? Experimente!</MSG>
+	<MSG>Em uma Clan War, você recebe 1.5 vezes a experiência. Não há perda de experiência por diferença de níveis.</MSG>
+</TIPS>    
+
+<!-- 왕초보 -->
+<TIPS category="4">
+	<MSG id="1">Para um ping estável, feche programas que possam estar fazendo downloads e se comunicando com a internet enquanto joga.</MSG>
+</TIPS>
+
+<!-- 듀얼토너먼트 -->
+<TIPS category="8">
+	<MSG id="1"></MSG>
+</TIPS>
+</XML>

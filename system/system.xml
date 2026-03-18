@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" ?>
+<XML>
+	<XMLHEADER>version="1.0"</XMLHEADER>
+
+	<SKIN>Default</SKIN>
+
+	<DEFFONT>Arial</DEFFONT>
+
+	<IME>false</IME>
+
+	<BAREPORT>
+		<ADDR>http://www.gunzleague.net</ADDR>
+		<DIR>incoming/gunz_US</DIR>
+	</BAREPORT>
+
+	<EMBLEM_URL>http://www.gunzleague.net/emblem/</EMBLEM_URL>
+	<TEMBLEM_URL>http://www.gunzleague.net/emblem/</TEMBLEM_URL>
+
+	<CASHSHOP_URL>http://www.gunzleague.net/</CASHSHOP_URL>
+
+	<HOMEPAGE>
+	    <URL>http://www.gunzleague.net</URL>
+	    <TITLE>Gunz League</TITLE>
+	</HOMEPAGE>
+
+	<LOCATORLIST>
+		<LOCATOR id="1" IP="192.99.166.141" />
+		<LOCATOR id="2" IP="192.99.166.141" />
+	</LOCATORLIST>
+
+	<TLOCATORLIST>
+		<LOCATOR id="1" IP="192.99.166.141" />
+		<LOCATOR id="2" IP="192.99.166.141" />
+	</TLOCATORLIST>
+</XML>

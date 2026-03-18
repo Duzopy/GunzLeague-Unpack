@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML>
+<!-- Error Massage -->
+<STR id="100">O comunicador não tem uma UID. Este comunicador precisa ser inicializado pelo Controle-Mestre.</STR>
+<STR id="101">O comunicador não tem espaço de UID para alocar sua UID.</STR>
+<STR id="110">O comunicador está tentando se conectar a uma conexão direta inválida.</STR>
+<STR id="200">O comando tem um receptor de UID inválido. Se você não se conectou a nenhum servidor e determinou o receptor padrão, precisa fazer isso primeiro.</STR>
+<STR id="300">Zona-do-Servidor não conecada ao Controle-Mestre.</STR>
+<STR id="301">Zone-do-Servidor está tentando invalidar o Controle-Mestre.</STR>
+<STR id="1000">Objeto UID inválido.</STR>
+<!--
+<STR id="1001"></STR>
+-->
+
+<STR id="2000">Map file open error.</STR>
+
+<!-- Connection, Login -->
+<STR id="10000">Você inseriu uma senha incorreta. Confirme sua senha e tente novamente.</STR>
+<STR id="10001">Este usuário já está em uso.</STR>
+<STR id="10002">Esta versão do cliente não é compatível com o servidor.</STR>
+<STR id="10003">O servidor está cheio.</STR>
+<STR id="10004">Este usuário foi banido do GunzLeague.</STR>
+<STR id="10005">A autenticação falhou.</STR>
+<STR id="10006"></STR>
+<STR id="10007">Falha na conexão. Por favor, tente novamente mais tarde.</STR>
+<STR id="10008">Falha de leitura das informações da conta. Por favor, tente novamente mais tarde.</STR>
+<STR id="10009">Versão errada do cliente. Por favor, baixe a versão mais recente no site do GunzLeague. </STR> <!-- Please run 'Repair' from the Ijji Reactor or reinstall the GunZ client. -->
+<STR id="10010">Favor aguardar enquanto o jogo tenta se conectar.</STR>
+<STR id="10011">Seu endereço IP é de uma região não aceita pelo servidor.</STR>
+<STR id="10012">Sua informação de Login está antiga ou indisponível. Por favor, reinicie o jogo.</STR> <!-- Please restart the Ijji Reactor. -->
+<STR id="10014">Criação da conta feita com sucesso. Obrigado por jogar o GunzLeague!</STR>
+<!-- Character Admin -->
+<STR id="10100">Este nome de personagem já está em uso.</STR>
+<STR id="10101">Você usou caracteres inválidos que não são permitidos. Use somente letras e números.</STR>
+<STR id="10102">Nome muito curto</STR>
+<STR id="10103">Nome muito longo</STR>
+<STR id="10104">Insira um nome para o personagem.</STR>
+<STR id="10110">Esse nome de personagem não existe.</STR>
+<STR id="10111">Não é possível apagar um personagem que pertence a um clã ou tem itens de cash no inventório.</STR>
+
+<!-- Item -->
+<STR id="20001">Bounty insuficiente.</STR>
+<STR id="20002">Você não pode comprar este item.</STR>
+<STR id="20003">Você não pode equipar este item.</STR>
+<STR id="20004">Você não pode retirar este item.</STR>
+<STR id="20005">Você não pode vender este item.</STR>
+<STR id="20006">Você não pode vender o item equipado.</STR>
+<STR id="20007">Este item não está disponível.</STR>
+<STR id="20008">Você tem itens demais.</STR>
+<STR id="20009">O item selecionado não existe.</STR>
+<STR id="20010">O item que você selecionou é muito pesado para sua configuração atual.</STR>
+<STR id="20011">Você precisa de um level maior para usar este item.</STR>
+<STR id="20012">Não é possível equipar dois deste item ao mesmo tempo.</STR>
+<STR id="20013">Não é possível retirar o item pois há muito peso.</STR>
+<STR id="20014">Você não pode vender um item de cash na loja.</STR>
+<STR id="20015">Você não pode pegar este item, ele não é do seu sexo.</STR>
+<STR id="20016">Este item não pode ser equipado, você não tem o level requerido. Quer o item mesmo assim?</STR>
+<STR id="20017">Você não pode enviar este item ao banco.</STR>
+<STR id="20018">Você só pode depositar um item de cash no banco.</STR>
+<STR id="20019">O item foi removido por uma queda de level.</STR>
+<STR id="20020">Não é possível equipar este item.</STR>
+<STR id="20021"></STR>
+<STR id="20024">Você só pode ter 30.000 itens iguais no seu inventório.</STR>
+<STR id="20025">Você só pode ter 30.000 unidades do item selecionado no inventório.</STR>
+<STR id="20026">Você só pode ter 30.000 unidades do mesmo item. Tente novamente mais tarde.</STR>
+
+<!-- Stage -->
+<STR id="30000">Não foi possível entrar na sala.</STR>
+<STR id="30001">A sala está cheia.</STR>
+<STR id="30002">Senha incorreta.</STR>
+<STR id="30003">Você não pode entrar no level atual.</STR>
+<STR id="30004">Não é possível entrar em um jogo já iniciado.</STR>
+<STR id="30005">Você não pode entrar.</STR>
+<STR id="30006">A sala não existe.</STR>
+<STR id="30007">A sala já está presente.</STR>
+<STR id="30008">Você não pode criar a sala.</STR>
+<STR id="30009">Não há sala disponível para entrar.</STR>
+
+<!-- Channel -->
+<STR id="30020">Não foi possível entrar no canal.</STR>
+<STR id="30021">Número máximo de usuários alcançado.</STR>
+<STR id="30022">Você não pode entrar no level atual.</STR>
+<STR id="30023">Se você tem um personagem acima do Lv. 21, não é possível entrar no canal de iniciantes.</STR>
+
+<!-- Primium Ticket -->
+
+<STR id="30026">Selecione um personagem primeiro.</STR>
+
+<!-- Clan -->
+<STR id="30030">Não foi possível criar o clã.</STR>
+<STR id="30031">O clã não pode ser fechado.</STR>
+<STR id="30032">Este nome de clã já está em uso.</STR>
+<STR id="30033">Você não tem membros o suficiente para criar o clã.</STR>
+<STR id="30034">Este usuário já pertence a outro clã.</STR>
+<STR id="30035">O membro que você convidou para entrar no seu clã não está no lobby.</STR>
+<STR id="30036">O nome do clã está incorreto.</STR>
+<STR id="30037">Este não é o líder do clã.</STR>
+<STR id="30038">Você não pode executar esta ação.</STR>
+<STR id="30039">Este usuário já pertence a outro clã.</STR>
+<STR id="30040">Seu pedido para entrar no clã foi rejeitado.</STR>
+<STR id="30041">Este usuário já é membro de outro clã.</STR>
+<STR id="30042">Não foi possível enviar o convite, o jogador está em uma sala.</STR>
+<STR id="30043">Você não entrou no clã.</STR>
+<STR id="30044">Você não pode sair do clã.</STR>
+<STR id="30045">Não foi possível adicionar um membro adicional ao clã.</STR>
+<STR id="30046">Seu amigo não está online.</STR>
+<STR id="30047">Não são do mesmo clã.</STR>
+<STR id="30048">Você não pode mudar suas permissões.</STR>
+<STR id="30049">O membro do clã não está disponível.</STR>
+<STR id="30050">Bounty insuficiente (BP 1000) para criar o clã.</STR>
+<STR id="30051">Somente personagens acima do Lv. 10 podem criar um clã.</STR>
+<STR id="30052">O clã será fechado em %s.</STR>
+
+<!-- Ladder -->
+<STR id="30070">Você não pode fazer o convite para uma Clan War.</STR>
+<STR id="30071">Um dos convidados saiu do canal.</STR>
+<STR id="30072">Quando essa mensagem aparece?</STR>
+<STR id="30073">Quando essa mensagem aparece?</STR>
+<STR id="30074">Clan Wars fechadas. Hora de funcionamento: 09:00 a.m.</STR>
+
+<!-- Clan Battle -->
+<STR id="30080">Vocês não são do mesmo clã.</STR>
+<STR id="30081">Não há outros membros do clã presentes.</STR>
+<STR id="30082">Um dos membros selecionados não está disponível para Clan Wars agora.</STR>
+
+<!-- Client -->
+<STR id="30103">Esta função ainda não é suportada.</STR>
+<STR id="30104">Por favor, não use linguagem profana ou vulgar.</STR>
+<STR id="30105">Por favor, não faça spam no canal ou em uma sala.</STR>
+<STR id="30106">Proibido de conversar por 1 minuto.</STR>
+
+<!-- Server Message -->
+<STR id="90000">Não foi possível acessar o servidor.</STR>
+<STR id="90002">Disconectado do servidor.</STR>
+
+<!-- Clan Message -->
+<STR id="100000">Você entrou no clã.</STR>
+<STR id="100001">O clã foi criado.</STR>
+
+<!-- Follow -->
+<STR id="110000">Você não pode entrar.</STR>
+
+<!-- Vote -->
+<STR id="120000">Não é possível iniciar uma votação.</STR>
+
+<!-- Disconnect message -->
+<STR id="130001">Uma tentativa de uso de hack foi detectada. A conexão com o servidor será interrompida.</STR>
+<STR id="130002">Esta conta foi bloqueada por conta de uma tentativa de uso de hack. A conta ficará bloqueada por uma hora.</STR>
+<STR id="130003">Conexão negada por conta do status do usuário. A conexão será interrompida em breve.</STR>
+<STR id="130004">Arquivo inválido detectado.</STR>
+<STR id="130005">Abuso do jogo detectado: sua conta foi suspensa por uma hora.</STR>
+<STR id="130006">A conta será bloqueada em uma hora.</STR>
+<STR id="130007">Seus personagens foram apagados por inatividade.</STR>
+
+<!-- DuelTournament message -->
+<STR id="140000">Este não é um canal de Torneios de Duelo.</STR>
+<STR id="140001">Você já pediu para entrar no Torneio de Duelo.</STR>
+<STR id="140002">Seu pedido falhou. Tente novamente mais tarde. Se o problema continuar, contate a administração do GunzLeague.</STR>
+<STR id="140003">O pedido de Torneio teve seu tempo máximo excedido.</STR>
+<STR id="140004">Não foi possível criar a partida.</STR>
+<STR id="140005">Não foi possível encontrar a partida.</STR>
+<STR id="140006">Há um erro na configuração da partida.</STR>
+<STR id="140007">Não foi possível iniciar a partida.</STR>
+<STR id="140008">A comunicação com a database está instável.</STR>
+<STR id="140009">Os Torneios de Duelo estão fechados. Tempo de funcionamento: de %d:00 às %d:59.</STR>
+
+<!-- Administrator message -->
+<STR id="150000">O personagem não foi encontrado.</STR>
+<STR id="150001">Não houve resposta da database. Tente novamente.</STR>
+
+<!-- Server -->
+<STR id="200000">Você não pode iniciar a votação.</STR>
+<STR id="200001">Você não pode usar esta função em uma partida pontuada.</STR>
+<STR id="200002">Uma votação já foi iniciada.</STR>
+<STR id="200003">A votação falhou.</STR>
+<STR id="200004">10 segundos restantes.</STR>
+<STR id="200005">30 segundos restantes.</STR>
+<STR id="200006">60 segundos restantes.</STR>
+<STR id="200007">Há muitos jogadores para começar o jogo.</STR>
+<STR id="200008">%s não está pronto(a).</STR>
+
+<!-- Challenge Quest -->
+<STR id="210000">%s está abaixo do level mínimo.</STR>
+<STR id="210001">Você não pode começar o desafio porque há um jogador abaixo do level mínimo.</STR>
+
+</XML>
